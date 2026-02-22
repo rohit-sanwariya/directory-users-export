@@ -1,10 +1,31 @@
-.venv
-__pycache__
-*.pyc
+# Python
+__pycache__/
+*.py[cod]
 *.pyo
 *.pyd
+*.sqlite3
+
+# Virtual Envs
+.venv/
+venv/
+
+# Django
+*.log
+media/
+staticfiles/
+
+# Environment
 .env
-.git
-.gitignore
-node_modules
-postgres_data
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Docker
+postgres_data/
+
+# UV
+uv.lock

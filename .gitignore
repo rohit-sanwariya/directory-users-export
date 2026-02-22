@@ -1,0 +1,72 @@
+# ----------------------------
+# Python
+# ----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# UV cache (if any local artifacts appear)
+.uv/
+
+# ----------------------------
+# Django
+# ----------------------------
+*.log
+db.sqlite3
+media/
+staticfiles/
+*.sqlite3
+
+# ----------------------------
+# Environment variables
+# ----------------------------
+.env
+.env.*
+*.env
+
+# ----------------------------
+# IDE / Editor
+# ----------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ----------------------------
+# OS
+# ----------------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------------
+# Docker
+# ----------------------------
+postgres_data/
+*.pid
+
+# ----------------------------
+# Coverage / Testing
+# ----------------------------
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ----------------------------
+# Build / Packaging
+# ----------------------------
+dist/
+build/
+*.egg-info/
+
+# ----------------------------
+# Node (if you add UI later)
+# ----------------------------
+node_modules/
+.idea/**
